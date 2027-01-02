@@ -5,6 +5,7 @@ while i<11:
     print(number,"*",i,"=",number*i);
     i+=1;
 
+
 #Range function:
 print(list(range(1,10)))
 print(list(range(9)))
